@@ -1,694 +1,154 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>布料供應商｜台灣製布料批發、皺皺布、四面彈防潑水、平織布現貨 | cloth9713.com</title>
-    <meta name="description" content="台灣布料批發供應商，提供皺皺布、四面彈防潑水機能布、A級平織布、聚酯羊毛布、TC布、無彈尼龍等現貨布料。適合洋裝、襯衫、外套、包包等製作，支援零售與布料批發，FB私訊享最優惠價格。">
-    <meta name="keywords" content="台灣布料,布料批發,布料供應商,現貨布料,皺皺布,泡泡布,四面彈布料,防潑水布料,平織布,羊毛布,聚酯羊毛布,尼龍布,TC布,涼感布料,機能布料,洋裝布料,襯衫布料,外套布料,包包布料,台灣製布料">
-
-    <link rel="canonical" href="https://www.cloth9713.com/">
-
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="布料批發供應商｜台灣製現貨布料">
-    <meta property="og:description" content="台灣製皺皺布、四面彈防潑水、平織布、聚酯羊毛布等現貨布料批發，FB私訊享最優惠價格！">
-    <meta property="og:url" content="https://www.cloth9713.com/">
-    <meta property="og:image" content="https://www.cloth9713.com/img3/og-preview.webp">
-    
-    <meta property="og:locale" content="zh_TW">
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Store",
-      "name": "布料供應商 cloth9713",
-      "url": "https://www.cloth9713.com/",
-      "description": "台灣製現貨布料批發，提供皺皺布、四面彈防潑水、A級平織布、聚酯羊毛布等多種服飾布料",
-      "telephone": "",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "TW"
-      },
-      "sameAs": [
-        "https://www.facebook.com/cloth9713",
-        "https://s.shopee.tw/3g0Sf3drxM"
-      ],
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "TWD",
-        "lowPrice": "55",
-        "highPrice": "85",
-        "offerCount": "8"
-      }
-    }
-    </script>
-
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-L6XSKYJ891"></script>
-    <script>
-         window.dataLayer = window.dataLayer || [];
-         function gtag(){dataLayer.push(arguments);}
-         gtag('js', new Date());
-         gtag('config', 'G-L6XSKYJ891');
-    </script>
-
-    <style>
-        /* ==========================================================================
-           1. 全域變數與基礎設定
-           ========================================================================== */
-        :root {
-            --primary-color: #0a2f57;
-            --accent-color: #c09d6c;
-            --bg-color: #fcfcfc;
-            --card-bg: #ffffff;
-            --text-main: #333333;
-            --text-muted: #777777;
-            --price-color: #d9534f;
-            --promo-color: #2e7d32;
-            --transition: all 0.3s ease;
-            --header-height: 140px;
-        }
-
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: var(--header-height);
-        }
-
-        body {
-            font-family: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            line-height: 1.7;
-        }
-
-        /* ==========================================================================
-           2. 標頭 (Header)
-           ========================================================================== */
-        header {
-            background-color: #fff;
-            padding: 5px 0 0 0;
-            border-bottom: 2px solid #f0f0f0;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-
-        .title-container {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 5px 20px;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 24px;
-            font-weight: 700;
-            letter-spacing: 3px;
-            color: var(--primary-color);
-            white-space: nowrap;
-        }
-
-        .header-actions {
-            display: flex;
-            flex-direction: row;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .btn-base {
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 600;
-            padding: 6px 15px;
-            border-radius: 4px;
-            white-space: nowrap;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            gap: 5px;
-            cursor: pointer;
-        }
-
-        .primary-btn {
-            background-color: var(--accent-color);
-            color: #fff !important;
-            border: 1.5px solid var(--accent-color);
-            box-shadow: 0 2px 6px rgba(192, 157, 108, 0.4);
-        }
-
-        .primary-btn:hover {
-            background-color: #a88757;
-            border-color: #a88757;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 10px rgba(192, 157, 108, 0.6);
-        }
-
-        .secondary-btn {
-            background-color: transparent;
-            color: #888 !important;
-            border: 1px solid #ccc !important;
-        }
-
-        .secondary-btn:hover {
-            border-color: #ee4d2d !important;
-            color: #ee4d2d !important;
-            background-color: #fff !important;
-            transform: translateY(-1px);
-            box-shadow: 0 2px 8px rgba(238, 77, 45, 0.1);
-        }
-
-        nav {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            padding: 5px 15px 10px 15px;
-            gap: 8px 10px;
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: var(--text-main);
-            font-size: 13px;
-            font-weight: 500;
-            white-space: nowrap;
-            transition: var(--transition);
-            padding: 5px 14px;
-            background: #f5f5f5;
-            border-radius: 20px;
-        }
-
-        nav a:hover {
-            color: var(--accent-color);
-            background: #fff;
-            border: 1px solid var(--accent-color);
-            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
-        }
-
-        /* ==========================================================================
-           3. 內容排版
-           ========================================================================== */
-        main { max-width: 1400px; margin: 15px auto; padding: 0 20px; }
-        section { margin-bottom: 50px; }
-
-        .section-header { display: flex; align-items: center; margin-bottom: 20px; }
-        .section-header h2 { font-size: 20px; font-weight: 600; color: var(--primary-color); margin: 0; }
-        .section-header h2 .number { color: var(--accent-color); margin-right: 8px; }
-        .section-header .line { flex-grow: 1; height: 1px; background: #e0e0e0; margin-left: 15px; }
-
-        .category-info {
-            background: #ffffff;
-            border-left: 5px solid var(--accent-color);
-            padding: 15px 20px;
-            margin-bottom: 25px;
-            border-radius: 4px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.03);
-        }
-
-        .info-row {
-            display: flex;
-            padding: 6px 0;
-            border-bottom: 1px dashed #eee;
-            font-size: 15px;
-            align-items: flex-start;
-        }
-
-        .info-row:last-child { border-bottom: none; }
-        
-        .info-row .label { 
-            min-width: 60px; 
-            color: var(--text-muted); 
-            font-weight: 600; 
-            margin-right: 8px; 
-            font-size: 14px; 
-            white-space: nowrap; 
-        }
-        
-        .info-row .value { color: var(--text-main); flex: 1; }
-        .info-row .price { color: var(--price-color); font-weight: 700; }
-        .info-row .promo { color: var(--promo-color); font-weight: 600; }
-
-        .fabric-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-            gap: 20px;
-        }
-
-        .fabric-item {
-            background: var(--card-bg);
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
-            transition: var(--transition);
-        }
-
-        .image-box {
-            width: 100%;
-            aspect-ratio: 3 / 4;
-            overflow: hidden;
-            background: #eee;
-            cursor: zoom-in;
-        }
-
-        .image-box img { width: 100%; height: 100%; object-fit: cover; transition: 0.4s; }
-        .fabric-item:hover img { transform: scale(1.05); }
-
-        /* ==========================================================================
-           關於我們區塊
-           ========================================================================== */
-        .about-section {
-            background: #fdfbf7;
-            border: 1px solid #ebdccc;
-            border-radius: 8px;
-            padding: 15px 20px;
-            margin: 5px 0 35px 0;
-            text-align: center;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
-        }
-
-        .about-headline {
-            font-size: 17px;
-            color: var(--primary-color);
-            font-weight: 700;
-            margin: 0 0 6px 0;
-            letter-spacing: 1px;
-        }
-
-        .about-tagline {
-            color: var(--price-color);
-            font-size: 14px;
-            margin: 0;
-        }
-
-        /* ==========================================================================
-           4. 頁尾與燈箱工具
-           ========================================================================== */
-        .lightbox {
-            display: none;
-            position: fixed;
-            z-index: 2000;
-            top: 0; left: 0; width: 100%; height: 100%;
-            background: rgba(0,0,0,0.9);
-            justify-content: center;
-            align-items: center;
-        }
-
-        .lightbox img {
-            max-width: 90%;
-            max-height: 90%;
-            object-fit: contain;
-            transform: scale(0.9);
-            transition: 0.3s;
-            box-shadow: 0 0 20px rgba(0,0,0,0.5);
-        }
-
-        .lightbox.active { display: flex; }
-        .lightbox.active img { transform: scale(1); }
-
-        .close-btn {
-            position: absolute;
-            top: 20px;
-            right: 25px;
-            color: #fff;
-            font-size: 45px;
-            font-weight: 300;
-            cursor: pointer;
-            line-height: 1;
-            z-index: 2100;
-        }
-
-        /* ==========================================================================
-           5. ✅ 懸浮 LINE 按鈕 — 圓形上下兩行款 (圖示在上、文字在下)
-           ========================================================================== */
-        .floating-line-btn {
-            position: fixed;
-            bottom: 120px;
-            right: 20px;
-            z-index: 999;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 3px;
-            width: 54px;
-            height: 54px;
-            background-color: #00B900;
-            border-radius: 50%;
-            box-shadow: 0 3px 12px rgba(0, 185, 0, 0.45);
-            transition: all 0.25s ease;
-            text-decoration: none;
-        }
-
-        .floating-line-btn:hover {
-            background-color: #009900;
-            transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(0, 153, 0, 0.55);
-        }
-
-        .floating-line-btn .line-icon {
-            width: 22px;
-            height: 22px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .floating-line-btn .line-icon svg {
-            width: 22px;
-            height: 22px;
-        }
-
-        .floating-line-btn .line-label {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .floating-line-btn .line-label span:first-child {
-            font-size: 10px;
-            font-weight: 700;
-            color: #fff;
-            letter-spacing: 0.5px;
-            line-height: 1;
-        }
-
-        /* 隱藏副標 */
-        .floating-line-btn .line-label .line-sub { display: none; }
-
-        /* ==========================================================================
-           📱 手機版
-           ========================================================================== */
-        @media (max-width: 768px) {
-            :root { --header-height: 160px; }
-
-            .fabric-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-
-            .title-container {
-                flex-direction: column;
-                gap: 8px;
-                padding: 8px 12px 2px 12px;
-            }
-
-            header h1 {
-                font-size: 20px;
-                letter-spacing: 2px;
-            }
-
-            .header-actions {
-                width: 100%;
-                justify-content: space-between;
-                gap: 8px;
-            }
-
-            .btn-base {
-                flex: 1;
-                justify-content: center;
-                font-size: 12px;
-                padding: 6px 2px;
-            }
-
-            nav {
-                padding: 5px 10px 8px 10px;
-                gap: 6px 8px;
-            }
-            nav a { font-size: 12px; padding: 4px 10px; }
-
-            .about-section {
-                margin: 0 0 25px 0;
-                padding: 12px 10px;
-            }
-            .about-headline { font-size: 15px; }
-            .about-tagline { font-size: 13px; }
-
-            section { margin-bottom: 35px; } 
-            .section-header { margin-bottom: 8px; } 
-            
-            .category-info { 
-                padding: 10px 15px; 
-                margin-bottom: 12px; 
-            }
-            
-            .info-row { 
-                font-size: 14px; 
-                padding: 4px 0; 
-            }
-            
-            .info-row .label { 
-                min-width: 56px; 
-                margin-right: 6px; 
-            }
-
-            /* 手機版懸浮按鈕調整 */
-            .floating-line-btn {
-                bottom: 60px;
-                right: 14px;
-                width: 50px;
-                height: 50px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>布料供應商｜台灣製布料批發、皺皺布、四面彈防潑水、平織布現貨 | cloth9713.com</title>
+<meta name="description" content="台灣布料批發供應商，提供皺皺布、四面彈防潑水機能布、A級平織布、聚酯羊毛布、TC布、無彈尼龍等現貨布料。適合洋裝、襯衫、外套、包包等製作，最少5碼起訂，FB私訊享最優惠價格。">
+<meta name="keywords" content="台灣布料,布料批發,布料供應商,現貨布料,皺皺布,泡泡布,四面彈布料,防潑水布料,平織布,羊毛布,聚酯羊毛布,尼龍布,TC布,涼感布料,機能布料,洋裝布料,襯衫布料,外套布料,包包布料,台灣製布料">
+<link rel="canonical" href="https://www.cloth9713.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="布料批發供應商｜台灣製現貨布料">
+<meta property="og:description" content="台灣製皺皺布、四面彈防潑水、平織布、聚酯羊毛布等現貨布料批發，FB私訊享最優惠價格！">
+<meta property="og:url" content="https://www.cloth9713.com/">
+<meta property="og:image" content="https://www.cloth9713.com/img3/og-preview.webp">
+<meta property="og:locale" content="zh_TW">
+<meta name="theme-color" content="#ffffff">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"布料供應商 cloth9713","url":"https://www.cloth9713.com/",
+"description":"台灣製現貨布料批發，提供皺皺布、四面彈防潑水、A級平織布、聚酯羊毛布等多種服飾布料",
+"address":{"@type":"PostalAddress","addressCountry":"TW"},
+"sameAs":["https://www.facebook.com/cloth9713","https://s.shopee.tw/3g0Sf3drxM"],
+"offers":{"@type":"AggregateOffer","priceCurrency":"TWD","lowPrice":"50","highPrice":"85","offerCount":"6"}}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-L6XSKYJ891"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-L6XSKYJ891');</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;line-height:1.7;color:#1f2d3d;background:#fff;-webkit-tap-highlight-color:transparent}
+a{color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+a:focus-visible,button:focus-visible{outline:3px solid #c09d6c;outline-offset:2px}
+.mock{background:#c8352b;color:#fff;text-align:center;font-size:13px;padding:4px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:6px 10px;z-index:3000}
+/* 標頭 */
+.top{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid #e7e9ec}
+.top .bar{display:flex;align-items:center;height:62px;gap:20px}
+.logo{font-size:20px;font-weight:700;letter-spacing:.15em;color:#0a2f57;text-decoration:none;white-space:nowrap}
+.top nav{display:flex;gap:18px;margin-left:auto;font-size:15px}
+.top nav a{text-decoration:none;color:#55606c;white-space:nowrap}.top nav a:hover{color:#0a2f57}
+.fb{display:inline-block;background:#0a2f57;color:#fff;text-decoration:none;border-radius:6px;padding:8px 16px;font-weight:700;font-size:15px;white-space:nowrap;touch-action:manipulation}
+.fb:hover{background:#123f72}
+.shop{display:inline-block;color:#55606c;text-decoration:none;border:1px solid #cfd4da;border-radius:6px;padding:7px 15px;font-size:15px;white-space:nowrap}
+.shop:hover{border-color:#ee4d2d;color:#ee4d2d}
+/* 開頭 */
+.hero .wrap{padding-top:56px;padding-bottom:56px;text-align:center}
+.hero p{margin-left:auto;margin-right:auto}.hero .acts,.hero .facts{justify-content:center}
+.cats{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:40px;text-align:left}
+.cats a{display:block;text-decoration:none;color:#1f2d3d;border:1px solid #e3e6ea;border-radius:10px;overflow:hidden;background:#fff}
+.cats a:hover{border-color:#0a2f57}
+.cats img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#eef0f2}
+.cats div{padding:9px 12px 11px}.cats b{display:block;font-size:15px;line-height:1.35}
+.cats span{font-size:13px;color:#7a8592}.cats em{font-style:normal;color:#d9534f;font-weight:700;font-size:17px;margin-right:2px}
+.cats.txt a{padding:4px 0;border-top:3px solid #0a2f57}.cats.txt div{padding:12px 14px}
+.pts{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border-top:1px solid #e3e6ea;border-bottom:1px solid #e3e6ea}
+.pts li{padding:22px 20px;text-align:center}.pts li+li{border-left:1px solid #e3e6ea}
+.pts b{display:block;font-size:17px;color:#0a2f57}.pts span{font-size:14px;color:#55606c}
+@media(max-width:760px){.cats{grid-template-columns:repeat(3,1fr);gap:8px;margin-top:28px}.cats div{padding:7px 8px 9px}.cats b{font-size:14px}.cats em{font-size:15px}
+.pts{grid-template-columns:1fr;margin-top:28px}.pts li{padding:14px 8px}.pts li+li{border-left:0;border-top:1px solid #e3e6ea}}
+.hero h1{font-size:32px;line-height:1.4;color:#0a2f57;font-weight:700;text-wrap:balance}
+.hero p{margin-top:12px;color:#55606c;font-size:16px;max-width:30em}
+.acts{margin-top:22px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.link{color:#0a2f57;font-weight:700;font-size:15px;text-underline-offset:4px}
+.facts{margin-top:28px;display:flex;gap:28px;font-size:14px;color:#55606c}.facts b{display:block;font-size:20px;color:#0a2f57}
+/* 價目表 */
+.prices{background:#f6f7f8;padding:40px 0}
+h2{font-size:22px;color:#0a2f57;padding-left:12px;border-left:4px solid #c09d6c;line-height:1.3}
+.prices h2{margin-bottom:14px}
+table{width:100%;border-collapse:collapse;background:#fff;font-variant-numeric:tabular-nums}
+th,td{padding:12px 14px;text-align:right;border-bottom:1px solid #eceef0}
+thead th{font-size:13px;color:#7a8592;font-weight:400}
+th:first-child,td:first-child{text-align:left}td:first-child a{font-weight:700;color:#1f2d3d;text-underline-offset:3px}
+td.low{color:#d9534f;font-weight:700}
+.rule{margin-top:12px;font-size:15px;color:#0a2f57;font-weight:700}
+.how{padding-top:36px}.how ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:s}
+.how li{counter-increment:s;border-top:2px solid #0a2f57;padding-top:10px}
+.how li::before{content:counter(s) ". ";color:#c09d6c;font-weight:700}
+.how b{font-size:16px}.how span{display:block;color:#55606c;font-size:14px}
+/* 布料區 */
+.sec{padding:44px 0;border-bottom:1px solid #eceef0;scroll-margin-top:70px}
+.sec .head{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px}
+.price{color:#d9534f;font-size:20px;font-weight:700}.price small{color:#2e7d32;font-size:14px;margin-left:10px;font-weight:400}
+dl{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:0 28px}
+dl div{display:grid;grid-template-columns:4.5em 1fr;padding:7px 0;border-bottom:1px dashed #e3e5e8;font-size:15px}dt{color:#7a8592}
+h3{margin-top:26px;font-size:17px;color:#0a2f57;scroll-margin-top:70px}
+.ph{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.ph a{display:block;border-radius:8px;overflow:hidden;background:#eef0f2;aspect-ratio:3/4;cursor:zoom-in}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.few{grid-template-columns:repeat(4,1fr)}
+/* 頁尾 */
+.end{background:#0a2f57;color:#fff;padding:48px 0;text-align:center}
+.end h2{border:0;padding:0;color:#fff;font-size:22px}
+.end p{color:#c9d3df;margin-top:8px;font-size:15px}
+.end .acts{justify-content:center}.end .fb{background:#c09d6c;color:#0a2f57}.end .fb:hover{background:#d3b385}
+.end .shop{color:#fff;border-color:#5a7393}.end .shop:hover{color:#fff;border-color:#fff}
+.end small{display:block;margin-top:28px;color:#8ea2b8;font-size:13px}
+/* 放大看照片 */
+.lb{position:fixed;inset:0;z-index:2000;background:rgba(10,20,32,.94);display:none;align-items:center;justify-content:center;overscroll-behavior:contain}
+.lb.on{display:flex}.lb img{max-width:92vw;max-height:86vh;object-fit:contain}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:40px;line-height:1;cursor:pointer;padding:12px 16px;touch-action:manipulation}
+.lb .x{top:6px;right:8px}.lb .pv{left:4px;top:50%;transform:translateY(-50%)}.lb .nx{right:4px;top:50%;transform:translateY(-50%)}
+.lb .n{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#c9d3df;font-size:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:760px){
+ .top .bar{height:auto;flex-wrap:wrap;gap:8px 12px;padding-top:8px}.logo{font-size:18px}.top .bar .fb{margin-left:auto;padding:6px 14px}
+ .top nav{order:3;flex:0 0 calc(100% + 32px);margin:0 -16px;padding:0 16px 8px;overflow-x:auto;gap:8px;font-size:14px;scrollbar-width:none}
+ .top nav::-webkit-scrollbar{display:none}
+ .top nav a{background:#f2f4f6;border-radius:999px;padding:6px 14px;color:#1f2d3d}
+ .hero .wrap{padding-top:28px;padding-bottom:32px}.hero h1{font-size:25px}.facts{gap:18px}
+ .how ol{grid-template-columns:1fr}dl{grid-template-columns:1fr}
+ .ph,.ph.few{grid-template-columns:1fr 1fr;gap:8px}.ph.one{grid-template-columns:1fr}.ph.one a{aspect-ratio:4/5}.price small{display:block;margin-left:0}.link{padding:8px 0}th,td{padding:10px 8px}
+ .sec,h3{scroll-margin-top:100px}
+}
+</style>
 </head>
 <body>
-
-<header id="site-header">
-    <div class="title-container">
-        <h1>布料供應商</h1>
-        <div class="header-actions">
-            <a href="https://s.shopee.tw/3g0Sf3drxM" target="_blank" class="btn-base secondary-btn">
-                🛒 蝦皮賣場(含平台費)
-            </a>
-            <a href="https://m.me/cloth9713" target="_blank" class="btn-base primary-btn">
-                💬 FB私訊詢問(價格優惠)
-            </a>
-        </div>
-    </div>
-    <nav>
-        <a href="#section-crinkle">皺皺布</a>
-        <a href="#section-1">格子</a>
-        <a href="#stripe-fabric">條紋</a>
-        <a href="#plain-fabric">素面</a>
-        <a href="#section-2">四面彈防潑水</a>
-        <a href="#section-3">聚酯羊毛</a>
-        <a href="#section-4">TC布</a>
-        <a href="#section-5">無彈尼龍</a>
-    </nav>
-</header>
-
-<main>
-
-    <div class="about-section">
-        <h2 class="about-headline">台灣布料批發・上市大廠製造・無中間商</h2>
-        <p class="about-tagline"><strong>現貨布料十幾萬碼！提供零碼、少量與大量採購</strong></p>
-    </div>
-
-    <section id="section-crinkle">
-        <div class="section-header"><h2><span class="number">1.</span>皺皺布系列</h2><div class="line"></div></div>
-        <div class="category-info">
-            <div class="info-row"><span class="label">價格</span><span class="value price">一碼 60元</span></div>
-            <div class="info-row"><span class="label">優惠</span><span class="value promo">10碼以上 58元，20碼以上 55元(可混搭)</span></div>
-            <div class="info-row"><span class="label">材質</span><span class="value">經紗(棉)加緯紗尼龍</span></div>
-            <div class="info-row"><span class="label">幅寬</span><span class="value">約 120-132 公分</span></div>
-            <div class="info-row"><span class="label">特色</span><span class="value">保有棉質舒適手感、較純棉更抗皺、不易縮水變形</span></div>
-            <div class="info-row"><span class="label">用途</span><span class="value">洋裝、睡衣、襯衫、褲子等</span></div>
-            <div class="info-row"><span class="label">產地</span><span class="value">台灣大廠製造</span></div>
-        </div>
-        <div class="fabric-grid">
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/60.webp" loading="eager" fetchpriority="high" decoding="async" alt="皺皺布 泡泡布"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/61.webp" loading="eager" decoding="async" alt="皺皺布 深色系"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/65.webp" loading="lazy" decoding="async" alt="皺皺布 深色系"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/67.webp" loading="lazy" decoding="async" alt="皺皺布 格紋"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/68.webp" loading="lazy" decoding="async" alt="皺皺布 條紋款"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/75.webp" loading="lazy" decoding="async" alt="皺皺布 棉尼龍混紡"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/76.webp" loading="lazy" decoding="async" alt="皺皺布 棉尼龍混紡"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/80.webp" loading="lazy" decoding="async" alt="皺皺布 現貨"></div></div>
-        </div>
-    </section>
-
-    <section id="section-1">
-        <div class="section-header"><h2><span class="number">2.</span>A級舒適平織布（格子/條紋/素面）</h2><div class="line"></div></div>
-        <div class="category-info">
-            <div class="info-row"><span class="label">價格</span><span class="value price">一碼 55元</span></div>
-            <div class="info-row"><span class="label">優惠</span><span class="value promo">10碼以上 53元，20碼以上 50 元(可混搭)</span></div>
-            <div class="info-row"><span class="label">材質</span><span class="value">A級尼龍 + 彈性纖維 (萊卡)</span></div>
-            <div class="info-row"><span class="label">幅寬</span><span class="value">約 132 公分</span></div>
-            <div class="info-row"><span class="label">特色</span><span class="value">吸濕排汗、滑順親膚、抗皺透氣</span></div>
-            <div class="info-row"><span class="label">用途</span><span class="value">襯衫、洋裝、睡衣、袖套等</span></div>
-            <div class="info-row"><span class="label">產地</span><span class="value">台灣大廠製造</span></div>
-        </div>
-        <div class="fabric-grid">
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/122.webp" loading="lazy" decoding="async" alt="A級平織格子布 尼龍萊卡 台灣製"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/123.webp" loading="lazy" decoding="async" alt="A級平織格子布 涼感布料批發"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/121.webp" loading="lazy" decoding="async" alt="A級平織布 格子款 台灣現貨"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/01.webp" loading="lazy" decoding="async" alt="A級平織格子布 尼龍萊卡 台灣製"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/02.webp" loading="lazy" decoding="async" alt="A級平織格子布 涼感布料批發"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/03.webp" loading="lazy" decoding="async" alt="A級平織布 格子款 台灣現貨"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/04.webp" loading="lazy" decoding="async" alt="平織格子布 抗皺吸濕排汗"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/05.webp" loading="lazy" decoding="async" alt="A級平織布 格紋 布料供應商"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/06.webp" loading="lazy" decoding="async" alt="A級尼龍萊卡格子布 台灣製"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/08.webp" loading="lazy" decoding="async" alt="平織格子布 襯衫洋裝布料"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/09.webp" loading="lazy" decoding="async" alt="A級平織布 台灣大廠製造"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/10.webp" loading="lazy" decoding="async" alt="A級平織格子布 現貨批發"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/11.webp" loading="lazy" decoding="async" alt="平織布 格子系列 涼感透氣"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/12.webp" loading="lazy" decoding="async" alt="A級平織布 格子 布料批發"></div></div>
-            <div class="fabric-item" id="stripe-fabric"><div class="image-box"><img src="img3/s/13.webp" loading="lazy" decoding="async" alt="A級平織條紋布 台灣製現貨"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/22.webp" loading="lazy" decoding="async" alt="平織條紋布 尼龍萊卡 布料批發"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/14.webp" loading="lazy" decoding="async" alt="A級條紋布 襯衫洋裝用料"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/15.webp" loading="lazy" decoding="async" alt="平織條紋布 台灣大廠製造"></div></div>
-            <div class="fabric-item" id="plain-fabric"><div class="image-box"><img src="img3/s/16.webp" loading="lazy" decoding="async" alt="A級平織素面布 台灣製現貨"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/17.webp" loading="lazy" decoding="async" alt="平織素面布 尼龍萊卡 布料批發"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/18.webp" loading="lazy" decoding="async" alt="A級素面平織布 涼感透氣"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/20.webp" loading="lazy" decoding="async" alt="平織素面布 台灣大廠布料"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/23.webp" loading="lazy" decoding="async" alt="A級平織素色布 現貨供應"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/28.webp" loading="lazy" decoding="async" alt="平織布 素面系列 台灣製"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/109.webp" loading="lazy" decoding="async" alt="A級平織布 格子 台灣布料供應"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/110.webp" loading="lazy" decoding="async" alt="A級平織布 條紋 現貨批發"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/115.webp" loading="lazy" decoding="async" alt="平織布 台灣製 布料批發"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/120.webp" loading="lazy" decoding="async" alt="A級尼龍萊卡平織布 現貨"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/125.webp" loading="lazy" decoding="async" alt="平織布 涼感吸濕排汗 台灣製"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/130.webp" loading="lazy" decoding="async" alt="A級平織布 抗皺 布料批發"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/140.webp" loading="lazy" decoding="async" alt="平織布 素面格子 台灣現貨"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/145.webp" loading="lazy" decoding="async" alt="A級平織布 台灣大廠製布料"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/150.webp" loading="lazy" decoding="async" alt="平織布 現貨供應 布料批發"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/155.webp" loading="lazy" decoding="async" alt="A級平織布 尼龍萊卡 現貨"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/160.webp" loading="lazy" decoding="async" alt="平織布 涼感透氣 台灣製造"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/170.webp" loading="lazy" decoding="async" alt="A級平織布 布料供應商 現貨"></div></div>
-        </div>
-    </section>
-
-    <section id="section-2">
-        <div class="section-header"><h2><span class="number">3.</span>四面彈防潑水機能布</h2><div class="line"></div></div>
-        <div class="category-info">
-            <div class="info-row"><span class="label">單價</span><span class="value price">一碼 80 元</span></div>
-            <div class="info-row"><span class="label">優惠</span><span class="value promo">任選10碼以上 78元/20碼以上 76元(可混搭)</span></div>
-            <div class="info-row"><span class="label">特色</span><span class="value">防潑水、透氣、四面彈性</span></div>
-            <div class="info-row"><span class="label">成分</span><span class="value">棉 55% + 尼龍 32% + 萊卡 13%</span></div>
-            <div class="info-row"><span class="label">幅寬</span><span class="value">132-138 公分</span></div>
-            <div class="info-row"><span class="label">重量</span><span class="value">每碼 230 公克</span></div>
-            <div class="info-row"><span class="label">用途</span><span class="value">外套、上衣、長短褲、登山褲等服飾</span></div>
-            <div class="info-row"><span class="label">產地</span><span class="value">台灣大廠（上市公司），品質保證！</span></div>
-        </div>
-        </div>
-        <div class="fabric-grid">
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/24.webp" loading="lazy" decoding="async" alt="四面彈防潑水"></div></div>
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/21.webp" loading="lazy" decoding="async" alt="四面彈防潑水"></div></div>
-        </div>
-    </section>
-
-    <section id="section-3">
-        <div class="section-header"><h2><span class="number">4.</span>聚酯羊毛機能布</h2><div class="line"></div></div>
-        <div class="category-info">
-            <div class="info-row"><span class="label">單價</span><span class="value price">一碼 85 元</span></div>
-            <div class="info-row"><span class="label">優惠</span><span class="value promo">10碼以上 83元/20碼以上 80元(可混搭)</span></div>
-            <div class="info-row"><span class="label">成分</span><span class="value">聚酯纖維 54% + 羊毛 34% + 彈性纖維 12%</span></div>
-            <div class="info-row"><span class="label">特色</span><span class="value">防縮羊毛、保暖、舒適</span></div>
-            <div class="info-row"><span class="label">幅寬</span><span class="value">132-140 公分</span></div>
-            <div class="info-row"><span class="label">重量</span><span class="value">每碼 255 公克</span></div>
-            <div class="info-row"><span class="label">用途</span><span class="value">上衣、外套、長短褲等各式服飾</span></div>
-            <div class="info-row"><span class="label">產地</span><span class="value">台灣大廠（上市公司），品質保證！</span></div>
-        </div>
-        <div class="fabric-grid">
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/25.webp" loading="lazy" decoding="async" alt="聚酯羊毛機能布 保暖外套布料台灣製"></div></div>
-        </div>
-    </section>
-
-    <section id="section-4">
-        <div class="section-header"><h2><span class="number">5.</span>TC布</h2><div class="line"></div></div>
-        <div class="category-info">
-            <div class="info-row"><span class="label">價格</span><span class="value price">一碼 65 元</span></div>
-            <div class="info-row"><span class="label">優惠</span><span class="value promo">10碼以上 63元 / 20碼以上 60元 (可混搭)</span></div>
-            <div class="info-row"><span class="label">材質</span><span class="value">TC材質</span></div>
-            <div class="info-row"><span class="label">碼重</span><span class="value">200公克</span></div>
-            <div class="info-row"><span class="label">幅寬</span><span class="value">約 132 公分</span></div>
-            <div class="info-row"><span class="label">用途</span><span class="value">襯衫、洋裝、睡衣等</span></div>
-            <div class="info-row"><span class="label">產地</span><span class="value">台灣大廠製造</span></div>
-        </div>
-        <div class="fabric-grid">
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/31.webp" loading="lazy" decoding="async" alt="TC布 台灣製 現貨布料批發供應"></div></div>
-        </div>
-    </section>
-
-    <section id="section-5">
-        <div class="section-header"><h2><span class="number">6.</span>無彈尼龍 (包包)</h2><div class="line"></div></div>
-        <div class="category-info">
-            <div class="info-row"><span class="label">價格</span><span class="value price">一碼 60 元</span></div>
-            <div class="info-row"><span class="label">優惠</span><span class="value promo">10碼以上 58元 / 20碼以上 55元 (可混搭)</span></div>
-            <div class="info-row"><span class="label">材質</span><span class="value">A級尼龍 (無彈)</span></div>
-            <div class="info-row"><span class="label">碼重</span><span class="value">200公克</span></div>
-            <div class="info-row"><span class="label">幅寬</span><span class="value">約 132 公分</span></div>
-            <div class="info-row"><span class="label">用途</span><span class="value">襯衫、洋裝、睡衣、包包等</span></div>
-            <div class="info-row"><span class="label">產地</span><span class="value">台灣大廠製造</span></div>
-        </div>
-        <div class="fabric-grid">
-            <div class="fabric-item"><div class="image-box"><img src="img3/s/35.webp" loading="lazy" decoding="async" alt="無彈尼龍布 A級 包包布料台灣製批發"></div></div>
-        </div>
-    </section>
-
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top"><div class="wrap"><div class="bar"><a class="logo" href="#">布料供應商</a><nav aria-label="布料分類"><a href="#section-crinkle">皺皺布</a><a href="#section-1">平織布</a><a href="#section-2">防潑水</a><a href="#section-3">羊毛布</a><a href="#section-4">TC 布</a><a href="#section-5">尼龍</a></nav><a class="fb" href="https://m.me/cloth9713" target="_blank" rel="noopener">FB 私訊</a></div></div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<h1>台灣上市大廠的現貨布料<br>少量也可以買</h1>
+<p>照片都是倉庫實拍。看到喜歡的色號，<br>FB 私訊告訴我們就好。</p>
+<div class="acts"><a class="fb" href="https://m.me/cloth9713" target="_blank" rel="noopener">FB 私訊問布</a><a class="link" href="#prices">看價目表</a></div>
+<div class="facts"><div><b>十幾萬碼</b>倉庫現貨</div><div><b>5 碼起訂</b>每款 2 碼起</div><div><b>50 元起</b>每碼價格</div></div>
+<ul class="cats"><li><a href="#section-crinkle"><img src="img3/s/60.webp" alt="皺皺布" width="400" height="400" decoding="async"><div><b>皺皺布</b><span><em>60</em>元／碼起</span></div></a></li><li><a href="#section-1"><img src="img3/s/123.webp" alt="A 級平織布" width="400" height="400" decoding="async"><div><b>A 級平織布</b><span><em>55</em>元／碼起</span></div></a></li><li><a href="#section-2"><img src="img3/s/24.webp" alt="四面彈防潑水機能布" width="400" height="400" decoding="async"><div><b>防潑水機能布</b><span><em>80</em>元／碼起</span></div></a></li><li><a href="#section-3"><img src="img3/s/25.webp" alt="聚酯羊毛機能布" width="400" height="400" decoding="async"><div><b>聚酯羊毛布</b><span><em>85</em>元／碼起</span></div></a></li><li><a href="#section-4"><img src="img3/s/31.webp" alt="TC 布" width="400" height="400" decoding="async"><div><b>TC 布</b><span><em>65</em>元／碼起</span></div></a></li><li><a href="#section-5"><img src="img3/s/35.webp" alt="無彈尼龍（包包）" width="400" height="400" decoding="async"><div><b>無彈尼龍</b><span><em>60</em>元／碼起</span></div></a></li></ul>
+</div></section>
+<section class="prices" id="prices"><div class="wrap"><h2>價目表</h2>
+<table><thead><tr><th>布料</th><th>1 碼</th><th>10 碼以上</th><th>20 碼以上</th></tr></thead><tbody><tr><td><a href="#section-crinkle">皺皺布</a></td><td>60</td><td>58</td><td class="low">55</td></tr><tr><td><a href="#section-1">A 級平織布</a></td><td>55</td><td>53</td><td class="low">50</td></tr><tr><td><a href="#section-2">四面彈防潑水機能布</a></td><td>80</td><td>78</td><td class="low">76</td></tr><tr><td><a href="#section-3">聚酯羊毛機能布</a></td><td>85</td><td>83</td><td class="low">80</td></tr><tr><td><a href="#section-4">TC 布</a></td><td>65</td><td>63</td><td class="low">60</td></tr><tr><td><a href="#section-5">無彈尼龍（包包）</a></td><td>60</td><td>58</td><td class="low">55</td></tr></tbody></table>
+<p class="rule">最少 5 碼起訂，每款至少 2 碼，不同布料可以混搭湊碼數。</p>
+<div class="how"><ol><li><b>看照片記下色號</b><span>每捲布上的白紙就是色號，畫紅線的是已經賣完。</span></li><li><b>FB 私訊告訴我們</b><span>傳色號和要幾碼，不確定的也可以直接問。</span></li><li><b>確認金額後出貨</b><span>我們回覆總金額和運費，確認後就寄出。</span></li></ol></div></div></section>
+<section class="sec" id="section-crinkle"><div class="wrap"><div class="head"><h2>皺皺布</h2><div class="price">一碼 60 元<small>10 碼以上 58 元，20 碼以上 55 元（可混搭）</small></div></div><dl><div><dt>材質</dt><dd>經紗（棉）加緯紗尼龍</dd></div><div><dt>幅寬</dt><dd>約 120–132 公分</dd></div><div><dt>特色</dt><dd>保有棉質手感，比純棉抗皺，不易縮水變形</dd></div><div><dt>適合做</dt><dd>洋裝、睡衣、襯衫、褲子</dd></div><div><dt>產地</dt><dd>台灣大廠製造</dd></div></dl><ul class="ph"><li><a href="img3/60.webp"><img src="img3/s/60.webp" alt="皺皺布 泡泡布 台灣製現貨" width="400" height="533" decoding="async"></a></li><li><a href="img3/61.webp"><img src="img3/s/61.webp" alt="皺皺布 泡泡布 台灣製現貨" width="400" height="533" decoding="async"></a></li><li><a href="img3/65.webp"><img src="img3/s/65.webp" alt="皺皺布 泡泡布 台灣製現貨" width="400" height="533" decoding="async"></a></li><li><a href="img3/67.webp"><img src="img3/s/67.webp" alt="皺皺布 泡泡布 台灣製現貨" width="400" height="533" decoding="async"></a></li><li><a href="img3/68.webp"><img src="img3/s/68.webp" alt="皺皺布 泡泡布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/75.webp"><img src="img3/s/75.webp" alt="皺皺布 泡泡布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/76.webp"><img src="img3/s/76.webp" alt="皺皺布 泡泡布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/80.webp"><img src="img3/s/80.webp" alt="皺皺布 泡泡布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li></ul></div></section><section class="sec" id="section-1"><div class="wrap"><div class="head"><h2>A 級平織布</h2><div class="price">一碼 55 元<small>10 碼以上 53 元，20 碼以上 50 元（可混搭）</small></div></div><dl><div><dt>材質</dt><dd>A 級尼龍＋彈性纖維（萊卡）</dd></div><div><dt>幅寬</dt><dd>約 132 公分</dd></div><div><dt>特色</dt><dd>吸濕排汗、滑順親膚、抗皺透氣</dd></div><div><dt>適合做</dt><dd>襯衫、洋裝、睡衣、袖套</dd></div><div><dt>產地</dt><dd>台灣大廠製造</dd></div></dl><h3 id="check-fabric">格子</h3><ul class="ph"><li><a href="img3/122.webp"><img src="img3/s/122.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/123.webp"><img src="img3/s/123.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/121.webp"><img src="img3/s/121.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/01.webp"><img src="img3/s/01.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/02.webp"><img src="img3/s/02.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/03.webp"><img src="img3/s/03.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/04.webp"><img src="img3/s/04.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/05.webp"><img src="img3/s/05.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/06.webp"><img src="img3/s/06.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/08.webp"><img src="img3/s/08.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/09.webp"><img src="img3/s/09.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/10.webp"><img src="img3/s/10.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/11.webp"><img src="img3/s/11.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/12.webp"><img src="img3/s/12.webp" alt="A級平織格子布 尼龍萊卡 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li></ul><h3 id="stripe-fabric">條紋</h3><ul class="ph"><li><a href="img3/13.webp"><img src="img3/s/13.webp" alt="A級平織條紋布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/22.webp"><img src="img3/s/22.webp" alt="A級平織條紋布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/14.webp"><img src="img3/s/14.webp" alt="A級平織條紋布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/15.webp"><img src="img3/s/15.webp" alt="A級平織條紋布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li></ul><h3 id="plain-fabric">素面</h3><ul class="ph"><li><a href="img3/16.webp"><img src="img3/s/16.webp" alt="A級平織素面布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/17.webp"><img src="img3/s/17.webp" alt="A級平織素面布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/18.webp"><img src="img3/s/18.webp" alt="A級平織素面布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/20.webp"><img src="img3/s/20.webp" alt="A級平織素面布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/23.webp"><img src="img3/s/23.webp" alt="A級平織素面布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/28.webp"><img src="img3/s/28.webp" alt="A級平織素面布 台灣製現貨" width="400" height="533" loading="lazy" decoding="async"></a></li></ul><h3 id="more-fabric">更多倉庫實拍</h3><ul class="ph"><li><a href="img3/109.webp"><img src="img3/s/109.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/110.webp"><img src="img3/s/110.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/115.webp"><img src="img3/s/115.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/120.webp"><img src="img3/s/120.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/125.webp"><img src="img3/s/125.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/130.webp"><img src="img3/s/130.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/140.webp"><img src="img3/s/140.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/145.webp"><img src="img3/s/145.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/150.webp"><img src="img3/s/150.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/155.webp"><img src="img3/s/155.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/160.webp"><img src="img3/s/160.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/170.webp"><img src="img3/s/170.webp" alt="A級平織布 倉庫現貨" width="400" height="533" loading="lazy" decoding="async"></a></li></ul></div></section><section class="sec" id="section-2"><div class="wrap"><div class="head"><h2>四面彈防潑水機能布</h2><div class="price">一碼 80 元<small>10 碼以上 78 元，20 碼以上 76 元（可混搭）</small></div></div><dl><div><dt>成分</dt><dd>棉 55%＋尼龍 32%＋萊卡 13%</dd></div><div><dt>幅寬</dt><dd>132–138 公分</dd></div><div><dt>重量</dt><dd>每碼 230 公克</dd></div><div><dt>特色</dt><dd>防潑水、透氣、四面彈性</dd></div><div><dt>適合做</dt><dd>外套、上衣、長短褲、登山褲</dd></div><div><dt>產地</dt><dd>台灣上市大廠</dd></div></dl><ul class="ph"><li><a href="img3/24.webp"><img src="img3/s/24.webp" alt="四面彈防潑水機能布 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li><li><a href="img3/21.webp"><img src="img3/s/21.webp" alt="四面彈防潑水機能布 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li></ul></div></section><section class="sec" id="section-3"><div class="wrap"><div class="head"><h2>聚酯羊毛機能布</h2><div class="price">一碼 85 元<small>10 碼以上 83 元，20 碼以上 80 元（可混搭）</small></div></div><dl><div><dt>成分</dt><dd>聚酯纖維 54%＋羊毛 34%＋彈性纖維 12%</dd></div><div><dt>幅寬</dt><dd>132–140 公分</dd></div><div><dt>重量</dt><dd>每碼 255 公克</dd></div><div><dt>特色</dt><dd>防縮羊毛、保暖、舒適</dd></div><div><dt>適合做</dt><dd>上衣、外套、長短褲</dd></div><div><dt>產地</dt><dd>台灣上市大廠</dd></div></dl><ul class="ph one"><li><a href="img3/25.webp"><img src="img3/s/25.webp" alt="聚酯羊毛機能布 保暖外套布料 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li></ul></div></section><section class="sec" id="section-4"><div class="wrap"><div class="head"><h2>TC 布</h2><div class="price">一碼 65 元<small>10 碼以上 63 元，20 碼以上 60 元（可混搭）</small></div></div><dl><div><dt>材質</dt><dd>TC</dd></div><div><dt>碼重</dt><dd>200 公克</dd></div><div><dt>幅寬</dt><dd>約 132 公分</dd></div><div><dt>適合做</dt><dd>襯衫、洋裝、睡衣</dd></div><div><dt>產地</dt><dd>台灣大廠製造</dd></div></dl><ul class="ph one"><li><a href="img3/31.webp"><img src="img3/s/31.webp" alt="TC布 台灣製 現貨布料" width="400" height="533" loading="lazy" decoding="async"></a></li></ul></div></section><section class="sec" id="section-5"><div class="wrap"><div class="head"><h2>無彈尼龍（包包）</h2><div class="price">一碼 60 元<small>10 碼以上 58 元，20 碼以上 55 元（可混搭）</small></div></div><dl><div><dt>材質</dt><dd>A 級尼龍（無彈）</dd></div><div><dt>碼重</dt><dd>200 公克</dd></div><div><dt>幅寬</dt><dd>約 132 公分</dd></div><div><dt>適合做</dt><dd>襯衫、洋裝、睡衣、包包</dd></div><div><dt>產地</dt><dd>台灣大廠製造</dd></div></dl><ul class="ph one"><li><a href="img3/35.webp"><img src="img3/s/35.webp" alt="無彈尼龍布 包包布料 台灣製" width="400" height="533" loading="lazy" decoding="async"></a></li></ul></div></section>
 </main>
-
-<footer>
-    <div style="text-align: center; padding: 50px 20px; background: #fff; border-top: 1px solid #eee;">
-        <h3 style="color: var(--primary-color); margin-bottom: 25px; font-weight: 600;">有喜歡的布料嗎？馬上聯絡我們！</h3>
-
-        <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
-            <a href="https://s.shopee.tw/3g0Sf3drxM" target="_blank" class="btn-base secondary-btn" style="padding: 10px 25px; font-size: 15px;">
-                🛒 蝦皮賣場(含平台費)
-            </a>
-            <a href="https://m.me/cloth9713" target="_blank" class="btn-base primary-btn" style="padding: 10px 25px; font-size: 15px;">
-                💬 私訊洽詢(推薦)
-            </a>
-        </div>
-
-        <p style="color: var(--price-color); font-size: 15px; margin-top: 25px; font-weight: bold;">
-            📢 FB 私訊買最便宜！蝦皮因平台抽成，定價較高。
-        </p>
-
-        <p style="color: #bbb; font-size: 13px; margin-top: 30px;">&copy; 2026 布料供應商 | 台灣大廠布料供應</p>
-    </div>
-</footer>
-
-
-<div class="lightbox" id="lightbox" onclick="closeLightbox()">
-    <span class="close-btn" onclick="closeLightbox()">&times;</span>
-    <img src="" id="lightbox-img" onclick="event.stopPropagation()">
-</div>
-
+<footer class="end"><div class="wrap">
+<h2>有喜歡的布料嗎？</h2>
+<p>FB 私訊買最便宜！蝦皮因平台抽成，定價較高。</p>
+<div class="acts"><a class="fb" href="https://m.me/cloth9713" target="_blank" rel="noopener">FB 私訊問布</a><a class="shop" href="https://s.shopee.tw/3g0Sf3drxM" target="_blank" rel="noopener">蝦皮賣場</a></div>
+<small>© 2026 布料供應商｜台灣大廠布料供應</small>
+</div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="放大看照片"><img src="" alt=""><button class="x" type="button" aria-label="關閉">×</button><button class="pv" type="button" aria-label="上一張">‹</button><button class="nx" type="button" aria-label="下一張">›</button><div class="n" aria-live="polite"></div></div>
 <script>
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
-    const header = document.getElementById('site-header');
-
-    function updateScrollPadding() {
-        const headerHeight = header.offsetHeight;
-        document.documentElement.style.setProperty('--header-height', headerHeight + 'px');
-    }
-
-    window.addEventListener('load', updateScrollPadding);
-    window.addEventListener('resize', updateScrollPadding);
-
-    document.querySelectorAll('.image-box img').forEach(image => {
-        image.onclick = (e) => {
-            e.stopPropagation();
-            lightboxImg.src = image.src.replace('/img3/s/', '/img3/'); // 點開時載入大張清楚照片
-            lightbox.classList.add('active');
-            document.body.style.overflow = 'hidden';
-        };
-    });
-
-    function closeLightbox() {
-        lightbox.classList.remove('active');
-        document.body.style.overflow = 'auto';
-    }
-
-    document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeLightbox();
-    });
+(function(){
+ var links=[].slice.call(document.querySelectorAll('.ph a')),lb=document.getElementById('lb'),im=lb.querySelector('img'),n=lb.querySelector('.n'),i=0,last;
+ function show(k){i=(k+links.length)%links.length;im.src=links[i].href;im.alt=links[i].firstChild.alt;n.textContent=(i+1)+' / '+links.length}
+ function close(){lb.classList.remove('on');document.body.style.overflow='';im.src='';if(last)last.focus()}
+ links.forEach(function(a,k){a.addEventListener('click',function(e){e.preventDefault();last=a;show(k);lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.x').focus()})});
+ lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=function(e){e.stopPropagation();show(i-1)};lb.querySelector('.nx').onclick=function(e){e.stopPropagation();show(i+1)};
+ lb.addEventListener('click',function(e){if(e.target===lb)close()});
+ document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
+ var x0=null;lb.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+ lb.addEventListener('touchend',function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(d<0?i+1:i-1);x0=null});
+})();
 </script>
 </body>
 </html>
